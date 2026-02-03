@@ -1,0 +1,2 @@
+# 62116a07-968e-491c-b799-ac747d487f16-hero-2
+Hero section variant 2 for 62116a07-968e-491c-b799-ac747d487f16
